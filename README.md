@@ -11,5 +11,10 @@
 4. Add the FileOrganizer path inside the "Path" variable.
 5. Open Command Prompt to verify if the organize.exe is installed correctly. Type organize/organize.exe. It should output a guide on how to use it.
 
+### Mac installation guide:
+1. Extract the zip file, and copy the organize file.
+2. Paste it in ~/.local/bin.
+3. Open Terminal app, and type organize to check if it is working. 
+
 ### Usage:
   Type "organize" on cmd. If you are using powershell, just type "./organize".
