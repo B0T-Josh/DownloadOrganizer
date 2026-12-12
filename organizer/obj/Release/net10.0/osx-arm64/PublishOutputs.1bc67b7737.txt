@@ -1,0 +1,2 @@
+/Users/josh/Documents/Program/C#/organizer/bin/Release/net10.0/osx-arm64/publish/organizer.pdb
+/Users/josh/Documents/Program/C#/organizer/bin/Release/net10.0/osx-arm64/publish/organizer

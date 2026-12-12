@@ -1,0 +1,42 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="organizer.MainWindow"
+        Title="File Organizer"
+        Width="600" Height="230"
+        WindowStartupLocation="CenterScreen">
+
+    <StackPanel Margin="20" Spacing="14" VerticalAlignment="Center">
+        <Border Background="#1E1E1E"
+                BorderBrush="#333333"
+                BorderThickness="1"
+                CornerRadius="8"
+                Padding="16">
+            <StackPanel Spacing="10">
+                <TextBlock Text="Target Directory" FontWeight="SemiBold" />
+
+                <Grid ColumnDefinitions="*, Auto">
+                    <TextBox x:Name="FolderPathBox"
+                             Grid.Column="0"
+                             PlaceholderText="Select a folder to organize..."
+                             IsReadOnly="True"
+                             Margin="0,0,8,0" />
+
+                    <Button Grid.Column="1"
+                            Content="Browse..."
+                            Click="OnBrowseClick" />
+                </Grid>
+            </StackPanel>
+        </Border>
+
+        <Grid ColumnDefinitions="*, Auto">
+            <TextBlock x:Name="StatusText"
+                       Grid.Column="0"
+                       VerticalAlignment="Center"
+                       Foreground="Gray" />
+
+            <Button Grid.Column="1"
+                    Content="Organize Files"
+                    Click="OnOrganizeClick" />
+        </Grid>
+    </StackPanel>
+</Window>

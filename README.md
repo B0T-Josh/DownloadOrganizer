@@ -18,3 +18,9 @@
 
 ### Usage:
   Type "organize" on cmd. If you are using powershell, just type "./organize".
+
+### Organizer 
+This is the version of "orgaize" that has GUI integrated
+
+### Organize 
+This is the terminal version only.

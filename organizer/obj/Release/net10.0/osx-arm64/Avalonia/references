@@ -1,0 +1,194 @@
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.Base.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.Controls.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.DesignerSupport.dll
+/Users/josh/.nuget/packages/avalonia.desktop/12.2.1/lib/net10.0/Avalonia.Desktop.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.Dialogs.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.dll
+/Users/josh/.nuget/packages/avalonia.fonts.inter/12.2.1/lib/net10.0/Avalonia.Fonts.Inter.dll
+/Users/josh/.nuget/packages/avalonia.freedesktop.atspi/12.2.1/lib/net10.0/Avalonia.FreeDesktop.AtSpi.dll
+/Users/josh/.nuget/packages/avalonia.freedesktop/12.2.1/lib/net10.0/Avalonia.FreeDesktop.dll
+/Users/josh/.nuget/packages/avalonia.harfbuzz/12.2.1/lib/net10.0/Avalonia.HarfBuzz.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.Markup.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.Markup.Xaml.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.Metal.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.MicroCom.dll
+/Users/josh/.nuget/packages/avalonia.native/12.2.1/lib/net10.0/Avalonia.Native.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.OpenGL.dll
+/Users/josh/.nuget/packages/avalonia.remote.protocol/12.2.1/lib/net10.0/Avalonia.Remote.Protocol.dll
+/Users/josh/.nuget/packages/avalonia.skia/12.2.1/lib/net10.0/Avalonia.Skia.dll
+/Users/josh/.nuget/packages/avalonia.themes.fluent2/12.2.1/lib/net10.0/Avalonia.Themes.Fluent2.dll
+/Users/josh/.nuget/packages/avalonia/12.2.1/ref/net10.0/Avalonia.Vulkan.dll
+/Users/josh/.nuget/packages/avalonia.win32/12.2.1/lib/net10.0/Avalonia.Win32.Automation.dll
+/Users/josh/.nuget/packages/avalonia.win32/12.2.1/lib/net10.0/Avalonia.Win32.dll
+/Users/josh/.nuget/packages/avalonia.x11/12.2.1/lib/net10.0/Avalonia.X11.dll
+/Users/josh/.nuget/packages/harfbuzzsharp/8.3.1.3/lib/net8.0/HarfBuzzSharp.dll
+/Users/josh/.nuget/packages/microcom.runtime/0.11.7/lib/net8.0/MicroCom.Runtime.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/Microsoft.CSharp.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/Microsoft.VisualBasic.Core.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/Microsoft.VisualBasic.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/Microsoft.Win32.Primitives.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/Microsoft.Win32.Registry.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/mscorlib.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/netstandard.dll
+/Users/josh/.nuget/packages/skiasharp/3.119.4/ref/net10.0/SkiaSharp.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.AppContext.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Buffers.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Collections.Concurrent.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Collections.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Collections.Immutable.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Collections.NonGeneric.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Collections.Specialized.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ComponentModel.Annotations.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ComponentModel.DataAnnotations.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ComponentModel.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ComponentModel.EventBasedAsync.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ComponentModel.Primitives.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ComponentModel.TypeConverter.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Configuration.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Console.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Core.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Data.Common.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Data.DataSetExtensions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Data.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.Contracts.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.Debug.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.DiagnosticSource.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.FileVersionInfo.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.Process.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.StackTrace.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.TextWriterTraceListener.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.Tools.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.TraceSource.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Diagnostics.Tracing.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Drawing.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Drawing.Primitives.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Dynamic.Runtime.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Formats.Asn1.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Formats.Tar.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Globalization.Calendars.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Globalization.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Globalization.Extensions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.Compression.Brotli.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.Compression.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.Compression.FileSystem.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.Compression.ZipFile.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.FileSystem.AccessControl.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.FileSystem.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.FileSystem.DriveInfo.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.FileSystem.Primitives.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.FileSystem.Watcher.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.IsolatedStorage.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.MemoryMappedFiles.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.Pipelines.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.Pipes.AccessControl.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.Pipes.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.IO.UnmanagedMemoryStream.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Linq.AsyncEnumerable.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Linq.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Linq.Expressions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Linq.Parallel.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Linq.Queryable.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Memory.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Http.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Http.Json.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.HttpListener.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Mail.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.NameResolution.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.NetworkInformation.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Ping.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Primitives.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Quic.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Requests.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Security.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.ServerSentEvents.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.ServicePoint.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.Sockets.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.WebClient.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.WebHeaderCollection.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.WebProxy.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.WebSockets.Client.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Net.WebSockets.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Numerics.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Numerics.Vectors.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ObjectModel.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.DispatchProxy.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.Emit.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.Emit.ILGeneration.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.Emit.Lightweight.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.Extensions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.Metadata.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.Primitives.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Reflection.TypeExtensions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Resources.Reader.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Resources.ResourceManager.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Resources.Writer.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.CompilerServices.Unsafe.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.CompilerServices.VisualC.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Extensions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Handles.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.InteropServices.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.InteropServices.JavaScript.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.InteropServices.RuntimeInformation.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Intrinsics.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Loader.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Numerics.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Serialization.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Serialization.Formatters.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Serialization.Json.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Serialization.Primitives.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Runtime.Serialization.Xml.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.AccessControl.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Claims.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Cryptography.Algorithms.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Cryptography.Cng.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Cryptography.Csp.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Cryptography.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Cryptography.Encoding.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Cryptography.OpenSsl.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Cryptography.Primitives.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Cryptography.X509Certificates.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Principal.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.Principal.Windows.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Security.SecureString.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ServiceModel.Web.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ServiceProcess.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Text.Encoding.CodePages.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Text.Encoding.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Text.Encoding.Extensions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Text.Encodings.Web.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Text.Json.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Text.RegularExpressions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.AccessControl.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.Channels.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.Overlapped.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.Tasks.Dataflow.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.Tasks.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.Tasks.Extensions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.Tasks.Parallel.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.Thread.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.ThreadPool.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Threading.Timer.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Transactions.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Transactions.Local.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.ValueTuple.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Web.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Web.HttpUtility.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Windows.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.Linq.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.ReaderWriter.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.Serialization.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.XDocument.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.XmlDocument.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.XmlSerializer.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.XPath.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/System.Xml.XPath.XDocument.dll
+/Users/josh/.nuget/packages/tmds.dbus.protocol/0.94.1/lib/net9.0/Tmds.DBus.Protocol.dll
+/Users/josh/Library/Application Support/dotnetup/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.15/ref/net10.0/WindowsBase.dll
